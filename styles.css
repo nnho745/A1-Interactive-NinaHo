@@ -1,0 +1,645 @@
+body{
+    margin: 0;
+    width: 1080px;
+    height:9660px;
+}
+.grain-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url(images/SVG/grain.gif);
+  opacity: 0.2;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+  z-index: 9999;
+}
+.box-container {
+  display: block;
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  background-color: black;
+
+}
+
+.box-frame {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  pointer-events: none; 
+}
+
+.box-content {
+  position: relative;
+  padding: 10px; 
+  z-index: 5;
+}
+#box1{
+    position: relative;
+    top:0px;
+    left: 0px;
+    background-image: url('images/SVG/maskbg.png');
+    background-size: cover;
+    background-position: 270px;
+
+}
+h1{
+    font-family: 'Zen Kaku Gothic Antique', sans-serif;
+    color: #FFFFEB;
+    font-size: 66px;
+    display: block;
+    padding: 40px;
+    position: relative;
+    top: 500px;
+    left: 240px;
+    width: 320px;
+    
+}
+#box2{
+    position: relative;
+    top: 600px;
+    left: 0px;
+}
+.building-far{
+    position: relative;
+    top: 250px;
+    left: 40px;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    display: block;
+}
+.building-far :hover{
+    filter: invert(4);
+    opacity: 0.5;
+}
+.building-near{
+    position: absolute;
+    top: 300px;
+    left: 1200px;
+    z-index: 3;
+    display: inline-block;
+}
+.building-near :hover{
+    filter: invert(4);
+    opacity: 0.5;
+}
+.road{
+    position: absolute;
+    top: 420px;
+    left: 100px;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    display: inline-block;
+    pointer-events: none;
+}
+h2{
+    /*--Moments of calm,<br/>nothing left to be found-->*/
+color: #FFFFEB;
+ font-size: 48px;
+ font-family: Noto Serif;
+ font-weight: 400;
+ word-wrap: break-word;
+ display: block;
+ position: relative;
+    top: 175px;
+    left: 290px;
+
+}
+#box3{
+    position: relative;
+    top: 600px;
+    left: 0px;
+
+}
+.bg3{
+    position: relative;
+    top: 0px;
+    left: 0px;  
+    width: 20%;
+    height: 20%;
+}
+.figure{
+    position: absolute;
+    top: 300px;
+    left: 500px;
+    z-index: 3;
+    display: inline-block;
+    pointer-events: none;
+    width: 60%;
+    height: 60%;
+}
+.figure-shadow{
+    position: absolute;
+    top: 300px;
+    left: 490px;
+    z-index: 2;
+    display: inline-block;
+    width: 60%;
+    height: 60%;
+}
+.figure-shadow :active{
+    transform: translate(300px, 0);
+    transition-duration: 600ms;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: forwards;
+}
+h3{
+    color: #FFFFEB;
+    font-size: 36px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    word-wrap: break-word;
+    display: block;
+    position: absolute;
+    top: 100px;
+    right: 380px;
+    text-align: right;
+}
+h4{
+    color: #000000;
+    font-size: 36px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    word-wrap: break-word;
+    display: block;
+    position: absolute;
+    bottom: 180px;
+    right: 380px;
+    text-align: right;
+}
+#box4{
+    position: relative;
+    top: -60px;
+    left: 0px;
+    background-color: #000000;
+    display: block;
+    z-index: 10;
+}
+h5{
+    color: #FFFFEB;
+    font-size: 50px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    display: block;
+    position: absolute;
+    top: 150px;
+    left: 300px;
+}
+h6{
+    color: #FFFFEB;
+    font-size: 50px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    display: block;
+    position: absolute;
+    top: 300px;
+    left: 500px;
+}
+h7{
+    color: #FFFFEB;
+    font-size: 50px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    display: block;
+    position: absolute;
+    top: 900px;
+    right: 300px;
+}
+.whiteglass{
+    position: absolute;
+    top: 200px;
+    left: 700px;
+    z-index: 3;
+    display: block;
+}
+.whiteglass :active{
+    filter: invert(10);
+    opacity: 1;
+    transform: translate(0,500px);
+    transition-duration: 900ms;
+    animation-timing-function: ease-in;
+    animation-fill-mode: forwards;
+    animation-iteration-count: 1;
+
+}
+#box5{
+    position: relative;
+    top: 1050px;
+    left: 0px;
+}
+.spotlight{
+    position: absolute;
+    top: 0px;
+    left: 500px;
+    z-index: 1;
+    display: block;
+    animation-play-state: paused;
+}
+.spotlight :hover{
+    transform: scale(120%);
+    transform: translate(0,30px);
+    transition-duration: 600ms;
+    animation-timing-function: ease-in;
+    animation-fill-mode: forwards;
+    animation-direction: alternate;
+
+}
+h8{
+    color: #000000;
+    font-size: 35px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    word-wrap: break-word;
+    display: block;
+    position: absolute;
+    top: 180px;
+    left: 760px;
+    align-content: right;
+    justify-content: right;
+    z-index: 2;
+
+}
+h8:hover{
+    background-color:rgb(137, 0, 2);
+}
+.maskedletters{
+    position: absolute;
+    top: 420px;
+    left: 760px;
+    z-index: 3;
+    display: block;
+    width: 20%;
+    height: 20%;
+    transform: rotate(-45deg);
+    z-index: 5;
+
+}
+.maskedletters :hover{
+    animation-name: rotate;
+    animation-duration: 1000ms;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+   @keyframes rotate{
+    0% {
+        transform: rotate(0) translate(0, 0);
+    }
+    50% {
+        transform: rotate(45deg) translate(0, 100px);
+
+    }
+    100% {
+        transform: rotate(0) translate(0, 150px);
+   }
+}
+   .spilledwine{
+    position: absolute;
+    top: 730px;
+    left: 800px;
+    z-index: 3;
+    display: block;
+    width: 10%;
+    height: 10%;
+}
+.spilledwine :hover{
+    transform: scale(130%);
+    transition-duration: 400ms;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+    animation-fill-mode: forwards;
+}
+.brokenglass{
+    position: absolute;
+    top: 700px;
+    left: 990px;
+    z-index: 4;
+    display: block;
+    width: 20%;
+    height: 20%;
+}
+.brokenglass :hover{
+       filter: invert(10);
+}
+#box6{
+    position: relative;
+    top: 1050px;
+    left: 0px;
+    background-image: url(images/SVG/blurry\ figures.png);
+    background-repeat: no-repeat;
+    background-position: 120px 30px;
+    }
+.lines{
+    position: absolute;
+    left: 190px;
+    top: 40px;
+    z-index: 5;
+}
+.maskblackperson{
+    position: absolute;
+    top: 95px;
+    right: 200px;
+    z-index: 3;
+    display: block;
+    width: 20%;
+    height: 20%;
+    z-index: 4;
+    animation: invert-color 3s ease-in-out infinite;
+    animation-play-state: running;
+}
+.maskblackperson:hover{
+    animation-play-state: paused;
+}   
+.maskredperson{
+    position: absolute;
+    top: 600px;
+    left: 800px;
+    z-index: 3;
+    display: block;
+    width: 20%;
+    height: 20%;
+    animation: invert-color 5s ease-in-out infinite;
+    animation-play-state:running;
+}   
+.maskredperson:hover{
+    animation-play-state: paused;
+}
+.maskwhiteperson{
+    position: absolute;
+    top: 603px;
+    left: 300px;
+    animation: invert-color 7s ease-in-out infinite;
+    animation-play-state:running;
+
+}   
+.maskwhiteperson:hover{
+    animation-play-state: paused;
+}   
+@keyframes invert-color {
+    0% { filter: invert(0); }
+    50% { filter: invert(100%); }
+    100% { filter: invert(0); }
+}
+h9{
+    color: #FFFFEB;
+    font-size: 35px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    word-wrap: break-word;
+    display: block;
+    position: absolute;
+    top: 300px;
+    left: 260px;
+    transform: rotate(16deg);
+    animation: color-change 5s infinite;
+}
+h9:hover{
+    color:rgb(137, 0, 2);
+}
+@keyframes color-change {
+    0% { color: #FFFFEB; }
+    50% { color: #FF0000; }
+    100% { color: #FFFFEB; }
+}
+
+h10{
+    color: #FFFFEB;
+    font-size: 30px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    word-wrap: break-word;
+    display: block;
+    position: absolute;
+    top: 300px;
+    right: 520px;
+    transform: rotate(16deg);
+    z-index: 6;
+}
+h10:hover{
+    color:rgb(137, 0, 2);
+
+}
+h11{
+    color: #FFFFEB;
+    font-size: 30px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    word-wrap: break-word;
+    display: block;
+    position: absolute;
+    top: 840px;
+    right: 370px;
+    z-index: 6;
+}
+h11:hover{
+    color:rgb(137, 0, 2);
+
+}
+    #box7{
+    position: relative;
+    top: 1050px;
+    left: 0px;
+
+}
+h12{
+    color: #FFFFEB;
+    font-size: 35px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    word-wrap: break-word;
+    display: block;
+    position: absolute;
+    top: 100px;
+    left: 260px;
+    animation-iteration-count: infinite;
+    animation-duration: 700ms;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: forwards;
+
+}
+h12:hover{
+    color:rgb(137, 0, 2);
+
+}
+h13{
+    color: #FFFFEB;
+    font-size: 45px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    word-wrap: break-word;
+    display: block;
+    position: absolute;
+    top: 450px;
+    left: 400px;
+    text-align: left;
+
+    
+}
+h13:hover{
+    color:rgb(137, 0, 2);
+
+}
+    
+h14{
+    color: #FFFFEB;
+    font-size: 20px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    word-wrap: break-word;
+    display: block;
+    position: absolute;
+    top: 890px;
+    left: 500px;
+    text-align: left;
+}
+h14:hover{
+    color:rgb(137, 0, 2);
+}
+@keyframes pulse {
+    0% { transform: scale(0.8); }
+    50% { transform: scale(0.9); }
+    100% { transform: scale(0.8); }
+}
+.heart{
+    position: absolute;
+    top: 200px;
+    left: 1000px;
+    z-index: 3;
+    display: block;
+    width: 20%;
+    height: 20%;
+    z-index: 1;
+    transform: scale(80%);
+    animation: pulse 2s infinite;
+    animation-direction: alternate;
+}
+.chain1{
+    position: absolute;
+    top: 20px;
+    left: 700px;
+    display: block;
+    width: 80%;
+    height: 80%;
+    z-index: 2;
+     animation: squeeze 2s infinite;
+    animation-direction: alternate;
+}
+.chain1:active{
+     animation-play-state:paused;
+}   
+.chain2{
+    position: absolute;
+    display: block;
+    width: 80%;
+    height: 80%;
+    transform: rotate(154deg) scale(80%);
+    z-index: -1;
+    top: 150px;
+    left: 700px;
+    animation: squeeze 2s infinite;
+    animation-direction: alternate;
+}
+@keyframes squeeze {
+    0% { transform: scale(0.8); }
+    50% { transform: scale(0.9); }
+    100% { transform: scale(0.8); }
+}
+#box8{
+    position: relative;
+    top: 1050px;
+    left: 0px;
+}
+.cage{
+    position: absolute;
+    top: 200px;
+    left: 800px;
+    z-index: 2;
+    display: block;
+    animation-timing-function: ease-in-out;
+    animation-duration: 500ms;
+    animation-direction: alternate;
+}
+.cage :hover{
+    transform: scalex(1.2) translate(0, -30px);
+}
+h15{
+    color: #FFFFEB;
+    font-size: 45px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    word-wrap: break-word;
+    display: block;
+    position: absolute;
+    top: 150px;
+    left: 350px;
+}
+h12:hover, h13:hover, h14:hover, h15:hover, h16:hover,h17:hover {
+   color:rgb(137, 0, 2);
+   background-color:#FFFFEB;
+   padding: 20px;
+}
+h16{
+    color: #FFFFEB;
+    font-size: 45px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    word-wrap: break-word;
+    display: block;
+    position: absolute;
+    top: 500px;
+    left: 1150px;
+    margin-top: 20px;
+    line-height: 100px;
+}
+#box9{
+    position: relative;
+    top: 1050px;
+    left: 0px;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+}
+h17{
+    color: #FFFFEB;
+    font-size: 48px;
+    font-family: 'Noto Serif', serif;
+    font-weight: 400;
+    word-wrap: break-word;
+    display: block;
+    position: absolute;
+    top: 800px;
+    left: 450px;
+    background-color:rgb(137, 0, 2);
+    z-index: 2;
+    padding: 20px;
+}
+.scene8{
+    position: absolute;
+    top: 40px;
+    left: 180px;
+    z-index: 1;
+    display: block;
+}
+@keyframes scale {
+    0%{transform:scale(1)}
+    100%{transform: scale(0.1);}
+    
+}
+.scene8 :active{
+    filter: sepia(40%);
+    animation: scale 3.5s ease-in-out;
+    animation-direction: alternate;
+    animation-fill-mode: forwards;
+    animation-iteration-count: 1;
+
+}
+h1:hover, h2:hover, h3:hover, h4:hover, h5:hover, h6:hover, h7:hover, h9:hover, h10:hover, h11:hover{
+    background-color: rgb(137, 0, 2);
+}
